@@ -1,24 +1,204 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="LifeCounter" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="Ny3-GO-4Xs">
+                                <rect key="frame" x="16" y="134" width="361" height="634"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cB1-xa-kUA">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="309"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="Lhz-x2-2Ou">
+                                                <rect key="frame" x="24" y="24" width="313" height="261"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Player1" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MW8-Wb-mrh">
+                                                        <rect key="frame" x="0.0" y="0.0" width="313" height="20.333333333333332"/>
+                                                        <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="20" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uLg-AW-nEC">
+                                                        <rect key="frame" x="0.0" y="32.33333333333335" width="313" height="76.666666666666686"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="64"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="w2f-br-7L6">
+                                                        <rect key="frame" x="0.0" y="121" width="313" height="140"/>
+                                                        <subviews>
+                                                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dTo-4L-D1l">
+                                                                <rect key="frame" x="0.0" y="0.0" width="72.333333333333329" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="+"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="fUi-vD-7bV"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button opaque="NO" tag="-1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AjL-aZ-TZM">
+                                                                <rect key="frame" x="80.333333333333343" y="0.0" width="72.333333333333343" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="-"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="4xj-5L-zEV"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button opaque="NO" tag="5" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mlt-Jz-ZOE">
+                                                                <rect key="frame" x="160.66666666666666" y="0.0" width="72" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="+5"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="tMB-cb-oXu"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button opaque="NO" tag="-5" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tDV-Y8-pgv">
+                                                                <rect key="frame" x="240.66666666666671" y="0.0" width="72.333333333333343" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="-5"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="lHl-wO-l7l"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="secondaryLabelColor"/>
+                                        <constraints>
+                                            <constraint firstItem="Lhz-x2-2Ou" firstAttribute="top" secondItem="cB1-xa-kUA" secondAttribute="topMargin" constant="16" id="3nM-ma-whe"/>
+                                            <constraint firstAttribute="trailingMargin" secondItem="Lhz-x2-2Ou" secondAttribute="trailing" constant="16" id="8I9-00-trr"/>
+                                            <constraint firstItem="Lhz-x2-2Ou" firstAttribute="leading" secondItem="cB1-xa-kUA" secondAttribute="leadingMargin" constant="16" id="rsC-yO-zli"/>
+                                            <constraint firstAttribute="bottomMargin" secondItem="Lhz-x2-2Ou" secondAttribute="bottom" constant="16" id="ugZ-0c-ZhQ"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="s94-Hi-Sgq">
+                                        <rect key="frame" x="0.0" y="325" width="361" height="309"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="0we-6l-KNq">
+                                                <rect key="frame" x="24" y="24" width="313" height="261"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Player2" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1Lj-Jq-6xQ">
+                                                        <rect key="frame" x="0.0" y="0.0" width="313" height="20.333333333333332"/>
+                                                        <fontDescription key="fontDescription" style="UICTFontTextStyleHeadline"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="20" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="r9E-11-aAy">
+                                                        <rect key="frame" x="0.0" y="32.333333333333378" width="313" height="76.666666666666686"/>
+                                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="64"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="drL-8p-963">
+                                                        <rect key="frame" x="0.0" y="121" width="313" height="140"/>
+                                                        <subviews>
+                                                            <button opaque="NO" tag="101" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xX0-UN-Y8Z">
+                                                                <rect key="frame" x="0.0" y="0.0" width="72.333333333333329" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="+"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="1gY-h8-EcF"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button opaque="NO" tag="-101" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kL6-4j-3v5">
+                                                                <rect key="frame" x="80.333333333333343" y="0.0" width="72.333333333333343" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="-"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="KCw-db-KHq"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button opaque="NO" tag="105" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DeX-aX-5ry">
+                                                                <rect key="frame" x="160.66666666666666" y="0.0" width="72" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="+5"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="UoS-TA-ZGW"/>
+                                                                </connections>
+                                                            </button>
+                                                            <button opaque="NO" tag="-105" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CpO-W0-xlT">
+                                                                <rect key="frame" x="240.66666666666671" y="0.0" width="72.333333333333343" height="140"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="plain" title="-5"/>
+                                                                <connections>
+                                                                    <action selector="lifeButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="NCb-g8-aPa"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="secondaryLabelColor"/>
+                                        <constraints>
+                                            <constraint firstItem="0we-6l-KNq" firstAttribute="leading" secondItem="s94-Hi-Sgq" secondAttribute="leadingMargin" constant="16" id="Bdv-cq-1p9"/>
+                                            <constraint firstAttribute="trailingMargin" secondItem="0we-6l-KNq" secondAttribute="trailing" constant="16" id="K1f-1P-NcK"/>
+                                            <constraint firstAttribute="bottomMargin" secondItem="0we-6l-KNq" secondAttribute="bottom" constant="16" id="RL5-bb-FhX"/>
+                                            <constraint firstItem="0we-6l-KNq" firstAttribute="top" secondItem="s94-Hi-Sgq" secondAttribute="topMargin" constant="16" id="fQ7-FJ-1Tp"/>
+                                        </constraints>
+                                    </view>
+                                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Player X LOSES!" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Uz9-iP-Rzh">
+                                        <rect key="frame" x="0.0" y="634" width="361" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="QTF-tf-mSC"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                                        <color key="textColor" systemColor="systemRedColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="s94-Hi-Sgq" firstAttribute="height" secondItem="cB1-xa-kUA" secondAttribute="height" id="sjM-Vo-LQR"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Ny3-GO-4Xs" secondAttribute="trailing" constant="16" id="0PP-A5-UpQ"/>
+                            <constraint firstItem="Ny3-GO-4Xs" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="16" id="77b-dh-YO9"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Ny3-GO-4Xs" secondAttribute="bottom" constant="16" id="7gB-lw-39x"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Ny3-GO-4Xs" secondAttribute="bottom" constant="16" id="QpU-DF-v6M"/>
+                            <constraint firstItem="Ny3-GO-4Xs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="ScD-Ec-mjl"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Ny3-GO-4Xs" secondAttribute="trailing" constant="16" id="VLL-Cp-pyI"/>
+                            <constraint firstItem="Ny3-GO-4Xs" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="16" id="dZA-5Q-Ldd"/>
+                            <constraint firstItem="Ny3-GO-4Xs" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="16" id="zRY-pf-cf5"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="player1LifeLabel" destination="uLg-AW-nEC" id="V0D-yP-xp4"/>
+                        <outlet property="player2LifeLabel" destination="r9E-11-aAy" id="hKU-75-5eU"/>
+                        <outlet property="resultLabel" destination="Uz9-iP-Rzh" id="LxU-tN-51I"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="138.1679389312977" y="130.98591549295776"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.23137254900000001" blue="0.18823529410000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
 </document>
